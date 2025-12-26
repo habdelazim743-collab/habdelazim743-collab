@@ -1,16 +1,78 @@
-## Hi there 👋
+<!-- Profile Banner -->
+<p align="center">
+  <img src="https://media.licdn.com/dms/image/v2/D4E22AQF2aoeWuEEQgw/feedshare-shrink_2048_1536/B4EZYNbKFoHUAo-/0/1743981946157?e=1768435200&v=beta&t=6JReoGTSDkEBWja7SKU4ILxe3wxxDRwtLiBXJvU9qjw" alt="LinkedIn Profile Picture" width="200"/>
+</p>
 
-<!--
-**habdelazim743-collab/habdelazim743-collab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<h2 align="center">Hi 👋, I'm Hussein Abdelazim, a Cloud & DevOps Engineer</h2>
+
+<p align="center">
+  🚀 Cloud • ⚙️ Automation • ☁️ Infrastructure • 🐳 Containers
+</p>
+
+---
+
+## 🧑‍💻 About Me
+
+I am a Cloud & DevOps Engineer focused on building scalable, secure, and automated infrastructure. I work with cloud platforms, containerization, and CI/CD pipelines to deliver reliable production-ready systems.
+
+---
+
+## 🛠️ Tech Stack
+
+### ☁️ Cloud
+<p>
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GCP-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white"/>
+</p>
+
+### ⚙️ DevOps & Containers
+<p>
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white"/>
+  <img src="https://img.shields.io/badge/OpenShift-EE0000?style=for-the-badge&logo=openshift&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Helm-0F4C92?style=for-the-badge&logo=helm&logoColor=white"/>
+</p>
+
+### 🔄 CI/CD & Tools
+<p>
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GitLab_CI-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white"/>
+</p>
+
+### 💻 Programming & Scripting
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white"/>
+</p>
+
+---
+
+## 📌 Featured Skills
+
+- Infrastructure as Code (Terraform, CloudFormation)
+- CI/CD Pipelines (GitHub Actions, Jenkins, GitLab CI)
+- Container Orchestration (Kubernetes, Helm, OpenShift)
+- Cloud Security & Best Practices
+
+---
+
+## 🤝 Connect With Me
+
+<p>
+  <a href="https://www.linkedin.com/in/hussein-abdelazim-2a49841a2?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="mailto:habdelazim743@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
+</p>
+
+---
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer"/>
+</p>
