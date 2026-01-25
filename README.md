@@ -1,6 +1,6 @@
 <!-- Profile Banner -->
 <p align="center">
-  <img src="https://media.licdn.com/dms/image/v2/D4E22AQF2aoeWuEEQgw/feedshare-shrink_2048_1536/B4EZYNbKFoHUAo-/0/1743981946157?e=1768435200&v=beta&t=6JReoGTSDkEBWja7SKU4ILxe3wxxDRwtLiBXJvU9qjw" alt="LinkedIn Profile Picture" width="200"/>
+  <img src="https://media.licdn.com/dms/image/v2/D4E22AQF2aoeWuEEQgw/feedshare-shrink_800/B4EZYNbKFoHUAg-/0/1743981946091?e=1770854400&v=beta&t=qtgG42qQjroky0K40lM2vSAGzPEOusXznNHQhbgbU1s" width="200"/>
 </p>
 
 
