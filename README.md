@@ -66,6 +66,9 @@ I am a Cloud & DevOps Engineer focused on building scalable, secure, and automat
   <a href="https://www.linkedin.com/in/hussein-abdelazim-2a49841a2?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
+  <a href="https://bitbucket.org/Hussein_Abdelazim" target="_blank">
+    <img src="https://img.shields.io/badge/Bitbucket-0052CC?style=for-the-badge&logo=bitbucket&logoColor=white"/>
+  </a>
   <a href="mailto:habdelazim743@gmail.com">
     <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
