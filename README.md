@@ -77,7 +77,7 @@ I am a Cloud & DevOps Engineer focused on building scalable, secure, and automat
 ---
 ## 📄 My CV
 
-[![CV Icon](https://img.shields.io/badge/CV-Download-blue)](https://drive.google.com/file/d/1zlS75m04WQSDfihO0oYMBNYyGi4n7Q5w/view?usp=drive_link)
+[![CV Icon](https://img.shields.io/badge/CV-Download-blue)](https://drive.google.com/file/d/1n6tR8RAqnvGzWhBhiC7XcP8ueVtHKjHG/view?usp=drive_link)
 ---
 
 
